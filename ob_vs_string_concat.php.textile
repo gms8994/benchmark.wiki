@@ -1,0 +1,2 @@
+ob();: 1000000 iterations took 54.34s at 18404.082/s
+sc();: 1000000 iterations took 58.42s at 17117.388/s
