@@ -1,5 +1,0 @@
-||_. Rate |_. Insert One |_. Insert One (Indexed) |_. Insert Multiple |_. Insert Multiple (Indexed) |
-|_. Insert One | 36.7/s | -- | -4% | -99% | -99% |
-|_. Insert One (Indexed) | 38.2/s | 4% | -- | -99% | -99% |
-|_. Insert Multiple | 2826/s | 7597% | 7292% | -- | -7% |
-|_. Insert Multiple (Indexed) | 3023/s | 8134% | 7808% | 7% | -- |

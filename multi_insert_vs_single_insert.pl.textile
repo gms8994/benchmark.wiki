@@ -1,7 +1,0 @@
-Ran on an AMD Phenom(tm) II X3 720 Processor, using MySQL Server version 5.1.37-1ubuntu5 with default my.cnf.
-
-2600 iterations of each results in:
-
-||_. Rate |_. Insert One |_. Insert Multiple |
-|_. Insert One | 33.4/s | -- | -99% |
-|_. Insert Multiple | 5532/s | 16443% | -- |

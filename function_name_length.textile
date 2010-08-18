@@ -1,2 +1,0 @@
-abcdefghijklmnopqrstuvwxyz();: 10000000 iterations took 27.73s at 360600.306/s
-abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz();: 10000000 iterations took 29.72s at 336516.638/s

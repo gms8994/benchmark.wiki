@@ -1,4 +1,0 @@
-single_quotes();: 1000000 iterations took 3.44s at 290290.594/s
-double_quotes();: 1000000 iterations took 3.50s at 285911.579/s
-double_quotes_interp();: 1000000 iterations took 3.54s at 282800.585/s
-sprint();: 1000000 iterations took 3.68s at 271536.428/s
