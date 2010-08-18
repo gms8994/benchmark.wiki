@@ -1,0 +1,7 @@
+Ran on an AMD Phenom(tm) II X3 720 Processor
+
+50,000,000 iterations of each results in:
+
+||_. Rate |_. sprintf |_. POSIX::floor |
+|_. sprintf | 3125000/s | -- | -16% |
+|_. POSIX::floor | 3711952/s | 19% | -- |
