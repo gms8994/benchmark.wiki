@@ -1,1 +1,11 @@
 Welcome to the benchmark wiki!
+
+h1. PHP
+
+# [[function_name_length]]
+
+h1. MySQL
+
+h1. Perl
+
+# [[perl_sprintf_vs_posix_floor.pl]]
