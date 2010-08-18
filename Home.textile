@@ -3,8 +3,13 @@ Welcome to the benchmark wiki!
 h1. PHP
 
 # [[function_name_length]]
+# [[ob_vs_string_concat.php]]
+# [[quote_comparison]]
 
 h1. MySQL
+
+# [[multi_insert_vs_single_insert.pl]]
+# [[multi_insert_vs_single_insert_indexed.pl]]
 
 h1. Perl
 
