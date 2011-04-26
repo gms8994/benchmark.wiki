@@ -5,6 +5,7 @@ h1. PHP
 # [[function_name_length]]
 # [[ob_vs_string_concat.php]]
 # [[quote_comparison]]
+# [[print_vs_echo]]
 
 h1. MySQL
 
