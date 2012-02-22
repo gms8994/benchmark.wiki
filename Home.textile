@@ -6,6 +6,8 @@ h1. PHP
 # [[ob_vs_string_concat.php]]
 # [[quote_comparison]]
 # [[print_vs_echo]]
+# [[serialize_vs_json]]
+# [[unserialize_vs_json]]
 
 h1. MySQL
 
