@@ -9,6 +9,7 @@ h1. PHP
 # [[Serialize_vs_json]]
 # [[Unserialize_vs_json]]
 # [[str_getcsv_vs_explode]]
+# [[str_replace_vs_strtr]]
 # [[substr_in_array]]
 
 h1. MySQL
